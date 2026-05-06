@@ -1,0 +1,1 @@
+document.getElementById('glavni').textContent += ' Dodato';

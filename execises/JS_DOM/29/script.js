@@ -1,0 +1,1 @@
+document.querySelector('#text2').style.fontSize = '24px';

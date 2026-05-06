@@ -1,0 +1,1 @@
+document.querySelector('#message').style.color = 'blue';

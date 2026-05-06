@@ -1,0 +1,1 @@
+document.querySelector('#par1').innerHTML = '<strong>Bold Text </strong>';
